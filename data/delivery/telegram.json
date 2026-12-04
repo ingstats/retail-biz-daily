@@ -1,0 +1,13 @@
+{
+ "schema": "ax-telegram/1",
+ "posts": {},
+ "check": {
+  "ok": true,
+  "bot": "@hc_retail_biz_daily_bot",
+  "chat": "@hc_retail_biz_daily",
+  "title": "개인금융사업팀 데일리",
+  "subscribers": 2,
+  "error": null,
+  "at": "2026-12-04T11:36:46+09:00"
+ }
+}
