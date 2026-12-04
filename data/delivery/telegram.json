@@ -1,6 +1,13 @@
 {
  "schema": "ax-telegram/1",
- "posts": {},
+ "posts": {
+  "2026-12-04": {
+   "message_id": 2,
+   "hash": "514b16d6de230ae4",
+   "sent_at": "2026-12-04T11:40:31+09:00",
+   "edited_at": null
+  }
+ },
  "check": {
   "ok": true,
   "bot": "@hc_retail_biz_daily_bot",
@@ -8,6 +15,10 @@
   "title": "개인금융사업팀 데일리",
   "subscribers": 2,
   "error": null,
-  "at": "2026-12-04T11:36:46+09:00"
+  "at": "2026-12-04T11:40:30+09:00"
+ },
+ "last": {
+  "at": "2026-12-04T11:40:31+09:00",
+  "result": "2026-12-04 게시"
  }
 }
