@@ -7,7 +7,7 @@
  "team": "하나캐피탈 개인금융사업팀",
  "news_title": "개인금융 동향",
  "data_tab": false,
- "telegram": "",
+ "telegram": "hc_retail_biz_daily",
  "send_at": "08:00",
  "web_url": "https://ingstats.github.io/retail-biz-daily",
  "hub_url": ""
